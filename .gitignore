@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+
+# Local tooling / assistant config (not part of the web app)
+.claude/
+.refact/
+
+# Source contest PDF (large binary, not needed to run the app)
+Anvith_Math_question_Paper.pdf
