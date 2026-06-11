@@ -2,6 +2,7 @@ node_modules
 dist
 dist-ssr
 *.local
+*.tsbuildinfo
 .DS_Store
 
 # Local tooling / assistant config (not part of the web app)
@@ -10,3 +11,6 @@ dist-ssr
 
 # Source contest PDF (large binary, not needed to run the app)
 Anvith_Math_question_Paper.pdf
+
+# Temporary PDF page renders used during question extraction
+.pdf_pages/
